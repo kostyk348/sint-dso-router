@@ -7,7 +7,7 @@
 ### DSO Deterministic Router — classifies tasks by semantic register and domain using hash-based lookup + decision tree.
 
 [![Release](https://img.shields.io/github/v/release/kostyk348/sint-dso-router?sort=semver&color=blue)](https://github.com/kostyk348/sint-dso-router/releases)
-[![License](https://img.shields.io/badge/license-Apache-2.0-green)](https://github.com/kostyk348/sint-dso-router/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-Apache--2.0-green)](https://github.com/kostyk348/sint-dso-router/blob/main/LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/kostyk348/sint-dso-router?branch=main)](https://github.com/kostyk348/sint-dso-router/commits/main)
 
 </div>
